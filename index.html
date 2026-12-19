@@ -538,6 +538,30 @@ footer {
 <footer>
   © 2026 Syed Mubarak | EHS Professional Portfolio
 </footer>
+<script>
+  const projectCards = document.querySelectorAll('.project-card');
+  const projectDialog = document.getElementById('projectDialog');
+  const dialogTitle = document.getElementById('projectDialogTitle');
+  const dialogDetails = document.getElementById('projectDialogDetails');
+  const closeProjectDialog = document.getElementById('closeProjectDialog');
 
+  projectCards.forEach(card => {
+    card.addEventListener('click', () => {
+      dialogTitle.textContent = card.dataset.title;
+      dialogDetails.textContent = card.dataset.details;
+      projectDialog.showModal();
+    });
+  });
+
+  closeProjectDialog.addEventListener('click', () => {
+    projectDialog.close();
+  });
+
+  projectDialog.addEventListener('click', event => {
+    if (event.target === projectDialog) {
+      projectDialog.close();
+    }
+  });
+</script>
 </body>
 </html>

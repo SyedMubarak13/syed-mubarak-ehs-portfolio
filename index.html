@@ -489,29 +489,58 @@ footer {
 <section id="certifications">
   <h2 class="section-title">Education & Certifications</h2>
   <div class="section-line"></div>
+
   <div class="cert-grid">
-    <div class="card">
+
+    <div class="card cert-card" role="button" tabindex="0"
+      data-title="NEBOSH International General Certificate"
+      data-details="NEBOSH International General Certificate. IG2 completed and IG1 currently pursuing.">
       <h3>NEBOSH</h3>
-      <p>International General Certificate – IG2 completed; IG1 pursuing.</p>
+      <p>International General Certificate</p>
+      <span>View Details +</span>
     </div>
-    <div class="card">
+
+    <div class="card cert-card" role="button" tabindex="0"
+      data-title="IOSH Managing Safely"
+      data-details="IOSH Managing Safely certification.">
       <h3>IOSH</h3>
       <p>Managing Safely</p>
+      <span>View Details +</span>
     </div>
-    <div class="card">
-      <h3>Diploma</h3>
-      <p>Fire & Safety Engineering</p>
+
+    <div class="card cert-card" role="button" tabindex="0"
+      data-title="Diploma in Fire & Safety Engineering"
+      data-details="Diploma in Fire & Safety Engineering.">
+      <h3>Fire & Safety</h3>
+      <p>Diploma in Fire & Safety Engineering</p>
+      <span>View Details +</span>
     </div>
-    <div class="card">
-      <h3>Diploma</h3>
-      <p>Electronics & Communication – Pursuing</p>
+
+    <div class="card cert-card" role="button" tabindex="0"
+      data-title="Electronics & Communication"
+      data-details="Diploma in Electronics & Communication – currently pursuing.">
+      <h3>Electronics & Communication</h3>
+      <p>Diploma – Pursuing</p>
+      <span>View Details +</span>
     </div>
-    <div class="card">
+
+    <div class="card cert-card" role="button" tabindex="0"
+      data-title="Microsoft Office"
+      data-details="Microsoft Office Diploma – Grade A.">
       <h3>Microsoft Office</h3>
       <p>Diploma – Grade A</p>
+      <span>View Details +</span>
     </div>
+
   </div>
 </section>
+
+<dialog id="certDialog">
+  <button type="button" id="closeCertDialog">✕</button>
+  <h2 id="certDialogTitle"></h2>
+  <p id="certDialogDetails"></p>
+</dialog>
+
 
 <section class="contact" id="contact">
   <h2 class="section-title">Let's Connect</h2>

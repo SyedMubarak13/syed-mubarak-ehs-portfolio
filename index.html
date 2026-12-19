@@ -437,28 +437,54 @@ footer {
   </div>
 </section>
 
+
 <section class="dark-section" id="projects">
   <h2 class="section-title">Project Experience</h2>
   <div class="section-line"></div>
+
   <div class="project-grid">
-    <div class="card">
+
+    <button type="button" class="card project-card"
+      data-title="Industrial Projects"
+      data-details="Project exposure includes AB InBev, United Beverages and Grasim Industries.">
       <h3>Industrial Projects</h3>
       <p>AB InBev, United Beverages and Grasim Industries.</p>
-    </div>
-    <div class="card">
+      <span>Click to explore +</span>
+    </button>
+
+    <button type="button" class="card project-card"
+      data-title="Corporate & Commercial"
+      data-details="Project exposure includes Google Hue Garden, Google Rio Business Park and NatWest.">
       <h3>Corporate & Commercial</h3>
       <p>Google Hue Garden, Google Rio Business Park and NatWest.</p>
-    </div>
-    <div class="card">
+      <span>Click to explore +</span>
+    </button>
+
+    <button type="button" class="card project-card"
+      data-title="Manufacturing & Infrastructure"
+      data-details="Project exposure includes Ola Cell Technologies, TATA and BOSCH RBAI Warehouse.">
       <h3>Manufacturing & Infrastructure</h3>
       <p>Ola Cell Technologies, TATA and BOSCH RBAI Warehouse.</p>
-    </div>
-    <div class="card">
+      <span>Click to explore +</span>
+    </button>
+
+    <button type="button" class="card project-card"
+      data-title="Construction & High-Rise"
+      data-details="Project exposure includes Godrej Nurture and other construction and interior projects.">
       <h3>Construction & High-Rise</h3>
       <p>Godrej Nurture and other construction and interior projects.</p>
-    </div>
+      <span>Click to explore +</span>
+    </button>
+
   </div>
 </section>
+
+<dialog id="projectDialog">
+  <button type="button" id="closeProjectDialog">✕</button>
+  <h2 id="projectDialogTitle"></h2>
+  <p id="projectDialogDetails"></p>
+</dialog>
+
 
 <section id="certifications">
   <h2 class="section-title">Education & Certifications</h2>

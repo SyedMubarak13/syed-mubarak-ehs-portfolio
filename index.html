@@ -592,5 +592,39 @@ footer {
     }
   });
 </script>
+  
+<script>
+  const certCards = document.querySelectorAll('.cert-card');
+  const certDialog = document.getElementById('certDialog');
+  const certDialogTitle = document.getElementById('certDialogTitle');
+  const certDialogDetails = document.getElementById('certDialogDetails');
+  const closeCertDialog = document.getElementById('closeCertDialog');
+
+  function openCertDialog(card) {
+    certDialogTitle.textContent = card.dataset.title;
+    certDialogDetails.textContent = card.dataset.details;
+    certDialog.showModal();
+  }
+
+  certCards.forEach(card => {
+    card.addEventListener('click', () => openCertDialog(card));
+
+    card.addEventListener('keydown', event => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        openCertDialog(card);
+      }
+    });
+  });
+
+  closeCertDialog.addEventListener('click', () => certDialog.close());
+
+  certDialog.addEventListener('click', event => {
+    if (event.target === certDialog) {
+      certDialog.close();
+    }
+  });
+</script>
+
 </body>
 </html>

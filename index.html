@@ -765,5 +765,40 @@ dialog button {
   });
 </script>
 
+<script>
+  const experienceCards = document.querySelectorAll('.experience-card');
+  const experienceDialog = document.getElementById('experienceDialog');
+  const experienceTitle = document.getElementById('experienceDialogTitle');
+  const experienceDetails = document.getElementById('experienceDialogDetails');
+  const closeExperience = document.getElementById('closeExperienceDialog');
+
+  function openExperience(card) {
+    experienceTitle.textContent = card.dataset.title;
+    experienceDetails.textContent = card.dataset.details;
+    experienceDialog.showModal();
+  }
+
+  experienceCards.forEach(card => {
+    card.addEventListener('click', () => openExperience(card));
+
+    card.addEventListener('keydown', event => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        openExperience(card);
+      }
+    });
+  });
+
+  closeExperience.addEventListener('click', () => {
+    experienceDialog.close();
+  });
+
+  experienceDialog.addEventListener('click', event => {
+    if (event.target === experienceDialog) {
+      experienceDialog.close();
+    }
+  });
+</script>
+
 </body>
 </html>
